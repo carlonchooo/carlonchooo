@@ -12,6 +12,10 @@ Todavía estoy definiendo mi línea de investigación. Me atrae el cruce entre l
 
 Último avance, 6 nov 2026: Propuesta de calibración de anagramas y diseño de tarea web
 
+[Experiencias de precariedad laboral](https://carlonxo.cl/proyectos/precariedad-laboral/) (manuscrito en revisión). Estudio cualitativo sobre cómo viven y entienden su trabajo personas con contratos temporales en Chile. Usa entrevistas en profundidad y análisis fenomenológico interpretativo. Soy parte del equipo de investigación donde me dedique a la formulación del proyecto, redacción del manuscrito, entrevistas y transcripciones.
+
+Último avance, 27 dic 2026: Versión completa del manuscrito.
+
 [Bienestar y trabajo](https://carlonxo.cl/proyectos/bienestar-trabajo/) (manuscrito en preparación). Busca investigar la relación entre el sentido de coherencia (modelo salutogénico) y años de experiencia laboral mediante la aplicación de instrumentos estandarizados. Soy el primer autor. Los resultados se publicarán con el artículo.
 
 Último avance, 17 dic 2026: Análisis estadístico actualizado.
