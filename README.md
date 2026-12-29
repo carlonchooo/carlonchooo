@@ -38,7 +38,7 @@ Todavía estoy definiendo mi línea de investigación. Me atrae el cruce entre l
 
 ## Otros trabajos
 
-[Mis Ramos](https://carlonxo.cl/proyectos/mis-ramos/) (en uso). Aplicación web que hice, con ayuda de IA, para ordenar mis ramos, pruebas y entregas. Divide cada trabajo en pasos y calcula notas en escala chilena. El acceso es privado porque guarda mis propios datos.
+[Mis Ramos](https://carlonxo.cl/proyectos/mis-ramos/) (en uso). Aplicación web que hice, con ayuda de IA, para ordenar mis ramos, pruebas y entregas. Divide cada trabajo en pasos y calcula notas en escala chilena. El acceso es privado porque guarda mis propios datos. [Código](https://github.com/carlonchooo/mis-ramos).
 
 Último avance, 21 oct 2026: Mejoras de seguridad.
 
