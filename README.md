@@ -4,7 +4,7 @@ Estudiante de Psicología, Universidad de La Serena (Chile)
 
 Soy parte del laboratorio de psicología experimental del Centro de Apoyo a la Docencia de la Facultad de Humanidades (CADH). Programo los experimentos en PsychoPy, administro las bases de datos y participo en el análisis.
 
-Todavía estoy definiendo mi línea de investigación. Me atrae el cruce entre la neurociencia cognitiva, el análisis de datos y la salud de las personas. Hasta ahora he trabajado con experimentos conductuales, aplicación de instrumentos y una revisión sistemática, y estoy empezando con EEG.
+Todavía estoy definiendo mi línea de investigación. Me atrae el cruce entre la neurociencia cognitiva, el análisis de datos y la salud de las personas. Hasta ahora he trabajado con experimentos conductuales, entrevistas en profundidad, aplicación de instrumentos y una revisión sistemática, y estoy empezando con EEG.
 
 ## Investigación
 
